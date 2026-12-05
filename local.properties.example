@@ -1,0 +1,7 @@
+# Local Android SDK path. Replace with the SDK path on your computer.
+# Windows example: sdk.dir=C:\\Users\\YOUR_USER\\AppData\\Local\\Android\\Sdk
+# macOS example: sdk.dir=/Users/YOUR_USER/Library/Android/sdk
+# Linux example: sdk.dir=/home/YOUR_USER/Android/Sdk
+
+# YouTube Browser uses the official YouTube mobile website in WebView.
+# No YOUTUBE_API_KEY is required for browsing, searching, or playing on the website.
