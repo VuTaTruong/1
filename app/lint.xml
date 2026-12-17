@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- VutaRide deliberately uses Media3 APIs marked UnstableApi for its custom DSP
+         processor and playback service. Opt in at the lint module level so lint
+         recognizes this intentional usage consistently across Kotlin call sites. -->
+    <issue id="UnsafeOptInUsageError">
+        <option name="opt-in" value="androidx.media3.common.util.UnstableApi" />
+    </issue>
+</lint>

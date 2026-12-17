@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="audit_admin_lock">Khóa quản trị</string>
+    <string name="audit_auto_protection">Bảo vệ tự động</string>
+    <string name="audit_call_role_missing">Chưa được đặt làm ứng dụng sàng lọc cuộc gọi</string>
+    <string name="audit_call_screening">Sàng lọc cuộc gọi</string>
+    <string name="audit_contacts">Danh bạ</string>
+    <string name="audit_contacts_missing">Chưa cấp quyền; tính năng danh bạ bị giới hạn</string>
+    <string name="audit_enabled">Đang bật</string>
+    <string name="audit_notifications">Thông báo</string>
+    <string name="audit_notifications_allowed">Thông báo được phép</string>
+    <string name="audit_notifications_disabled">Thông báo đang bị tắt hoặc chưa cấp quyền</string>
+    <string name="audit_permission_granted">Đã cấp quyền</string>
+    <string name="audit_pin_enabled">PIN quản trị đang bật</string>
+    <string name="audit_pin_missing">Chưa thiết lập PIN quản trị</string>
+    <string name="audit_role_granted">Đã cấp vai trò</string>
+    <string name="audit_sms_role">Vai trò SMS</string>
+    <string name="audit_sms_role_missing">Chưa là ứng dụng SMS mặc định</string>
+    <string name="audit_user_disabled">Người dùng đã tắt bảo vệ</string>
+    <string name="caller_reason_blocked">Số nằm trong danh sách chặn</string>
+    <string name="caller_reason_emergency">Số khẩn cấp</string>
+    <string name="caller_reason_hidden">Số gọi không hiển thị</string>
+    <string name="caller_reason_no_signal">Chưa có tín hiệu rủi ro cục bộ</string>
+    <string name="caller_reason_prefix">Khớp quy tắc đầu số %1$s</string>
+    <string name="caller_reason_unusual">Số có định dạng bất thường</string>
+    <string name="caller_reason_vip">Liên hệ được ưu tiên</string>
+    <string name="sms_reason_account">Tạo áp lực xác minh hoặc khóa tài khoản</string>
+    <string name="sms_reason_apk">Yêu cầu cài đặt tệp APK</string>
+    <string name="sms_reason_authority">Có dấu hiệu giả danh cơ quan chức năng</string>
+    <string name="sms_reason_money">Yêu cầu chuyển tiền hoặc nộp phí</string>
+    <string name="sms_reason_no_signal">Không phát hiện mẫu lừa đảo phổ biến trong bộ quy tắc cục bộ</string>
+    <string name="sms_reason_otp">Nhắc đến OTP hoặc mã xác thực</string>
+    <string name="sms_reason_reward">Nội dung thúc giục nhận thưởng hoặc hoàn tiền</string>
+    <string name="sms_reason_url">Tin nhắn có đường dẫn cần kiểm tra</string>
+    <string name="sms_reason_url_apk">Đường dẫn có dấu hiệu trỏ tới APK</string>
+</resources>
