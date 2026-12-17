@@ -1,0 +1,11 @@
+services:
+  vutaride-live:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "8080:8080"
+    volumes:
+      - vutaride_data:/app/data
+volumes:
+  vutaride_data:
